@@ -1,0 +1,10 @@
+Guarda aqui tus propias capturas en Windows, en este orden:
+
+01_stock_inicial.png
+02_salida_confirmada.png
+03_kardex_cuadernos.png
+04_rechazo_stock.png
+05_stock_final.png
+
+La captura 02 documenta el exito y la captura 05, el rechazo.
+Consulta la guia en PDF para ver el momento exacto de cada captura.
